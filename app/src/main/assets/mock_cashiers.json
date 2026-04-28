@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Caixa 01",
+    "open": true,
+    "attendant": "João Silva",
+    "localId": 1
+  },
+  {
+    "id": 2,
+    "name": "Caixa 02",
+    "open": false,
+    "attendant": "Maria Santos",
+    "localId": 1
+  },
+  {
+    "id": 3,
+    "name": "Caixa 01",
+    "open": true,
+    "attendant": "Pedro Oliveira",
+    "localId": 2
+  }
+]

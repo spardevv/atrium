@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Matriz",
+    "active": true,
+    "initialTime": "08:00:00",
+    "endTime": "18:00:00",
+    "enterpriseId": 1
+  },
+  {
+    "id": 2,
+    "name": "Filial Sul",
+    "active": true,
+    "initialTime": "09:00:00",
+    "endTime": "19:00:00",
+    "enterpriseId": 1
+  }
+]
