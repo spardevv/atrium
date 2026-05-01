@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Coca-Cola 350ml",
+    "image": "product_coke.png",
+    "price": 5.50,
+    "categoryId": 1,
+    "localId": 1,
+    "active": true,
+    "createdAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Suco de Laranja",
+    "image": "product_juice.png",
+    "price": 8.00,
+    "categoryId": 1,
+    "localId": 1,
+    "active": true,
+    "createdAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": 3,
+    "name": "X-Burguer",
+    "image": "product_burger.png",
+    "price": 15.90,
+    "categoryId": 2,
+    "localId": 1,
+    "active": true,
+    "createdAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Batata Frita",
+    "image": "product_fries.png",
+    "price": 10.00,
+    "categoryId": 2,
+    "localId": 1,
+    "active": true,
+    "createdAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": 5,
+    "name": "Bolos",
+    "image": "product_cake.png",
+    "price": 7.50,
+    "categoryId": 3,
+    "localId": 1,
+    "active": true,
+    "createdAt": "2024-01-01T10:00:00Z"
+  }
+]

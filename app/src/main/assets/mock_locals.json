@@ -5,7 +5,8 @@
     "active": true,
     "initialTime": "08:00:00",
     "endTime": "18:00:00",
-    "enterpriseId": 1
+    "enterpriseId": 1,
+    "createdAt": "2024-01-01T08:00:00Z"
   },
   {
     "id": 2,
@@ -13,6 +14,7 @@
     "active": true,
     "initialTime": "09:00:00",
     "endTime": "19:00:00",
-    "enterpriseId": 1
+    "enterpriseId": 1,
+    "createdAt": "2024-01-01T08:00:00Z"
   }
 ]

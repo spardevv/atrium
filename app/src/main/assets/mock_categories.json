@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Bebidas",
+    "image": "category_drinks.png",
+    "localId": 1
+  },
+  {
+    "id": 2,
+    "name": "Lanches",
+    "image": "category_snacks.png",
+    "localId": 1
+  },
+  {
+    "id": 3,
+    "name": "Sobremesas",
+    "image": "category_desserts.png",
+    "localId": 1
+  }
+]

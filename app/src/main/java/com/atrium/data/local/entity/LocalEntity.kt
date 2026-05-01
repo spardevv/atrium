@@ -12,7 +12,8 @@ data class LocalEntity(
     val active: Boolean,
     val initialTime: String,
     val endTime: String,
-    val enterpriseId: Int
+    val enterpriseId: Int,
+    val createdAt: String
 )
 
 fun LocalEntity.toDomain() = Local(
@@ -21,7 +22,8 @@ fun LocalEntity.toDomain() = Local(
     active = active,
     initialTime = initialTime,
     endTime = endTime,
-    enterpriseId = enterpriseId
+    enterpriseId = enterpriseId,
+    createdAt = createdAt
 )
 
 fun Local.toEntity() = LocalEntity(
@@ -30,5 +32,6 @@ fun Local.toEntity() = LocalEntity(
     active = active,
     initialTime = initialTime,
     endTime = endTime,
-    enterpriseId = enterpriseId
+    enterpriseId = enterpriseId,
+    createdAt = createdAt
 )

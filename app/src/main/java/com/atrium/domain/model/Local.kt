@@ -9,5 +9,6 @@ data class Local(
     val active: Boolean,
     val initialTime: String,
     val endTime: String,
-    val enterpriseId: Int
+    val enterpriseId: Int,
+    val createdAt: String
 )

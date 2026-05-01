@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -18,7 +19,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import compose.icons.FeatherIcons
+import compose.icons.feathericons.Code
 
 @Composable
 fun DevOptionsScreen(
@@ -35,6 +39,10 @@ fun DevOptionsScreen(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
+            Icon(
+                imageVector = FeatherIcons.Code,
+                contentDescription = "Home"
+            )
             Text(
                 text = "Modo Desenvolvedor",
                 style = MaterialTheme.typography.headlineMedium,
@@ -71,5 +79,16 @@ fun DevOptionsScreen(
                 }
             }
         }
+    }
+}
+
+
+@Preview(showBackground = true, showSystemUi = true)
+@Composable
+fun DevOptionsScreenPreview() {
+    MaterialTheme {
+        DevOptionsScreen(
+            onOptionSelected = {}
+        )
     }
 }
