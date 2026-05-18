@@ -1,6 +1,19 @@
 # Atrium Project
 
-Projeto Android moderno focado em [descrever objetivo principal aqui].
+Plataforma Android moderna para operação de PDV em eventos e totens de autoatendimento.
+
+O Atrium Project foi desenvolvido para oferecer uma experiência rápida, estável e intuitiva na venda de produtos, com foco em ambientes de alta demanda como:
+
+- Eventos
+- Shows
+- Festivais
+- Feiras
+- Praças de alimentação
+- Totens de autoatendimento
+
+A solução permite vendas com ou sem controle de estoque, integração com pagamentos e operação simplificada para atendentes e clientes.
+
+---
 
 ## 🚀 Começando
 
